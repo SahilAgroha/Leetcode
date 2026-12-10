@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/SahilAgroha/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/SahilAgroha/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/SahilAgroha/Leetcode/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/SahilAgroha/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SahilAgroha/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/SahilAgroha/Leetcode/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/SahilAgroha/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -455,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/SahilAgroha/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/SahilAgroha/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/SahilAgroha/Leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [2295-replace-elements-in-an-array](https://github.com/SahilAgroha/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SahilAgroha/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/SahilAgroha/Leetcode/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/SahilAgroha/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -542,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/SahilAgroha/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/SahilAgroha/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SahilAgroha/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
